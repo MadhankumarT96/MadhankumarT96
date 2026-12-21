@@ -1,4 +1,4 @@
- <h1 align="center">Hi 👋, I'm MADHAN KUMAR T</h1>
+<h1 align="center">Hi 👋, I'm MADHAN KUMAR T</h1>
 
 <h3 align="center">SAP Certified Back-End Developer – ABAP Cloud</h3>
 
@@ -36,18 +36,41 @@ My background combines programming knowledge, business process understanding, an
 
 ---
 
-## 🏆 Certifications
+## 🏆 Certifications & Professional Training
 
-| Certification | Issuing Organization |
-|---|---|
-| SAP Certified - Back-End Developer - ABAP Cloud | SAP |
-| SAP ABAP & SAP S/4HANA Training | MiniU EdTech |
-| Core Java & Full Stack Development | CISPRO Technologies |
-| Java SE 8 and SE 17 | Udemy |
+| Certification / Training | Issuing Organization | Year | Verification |
+|---|---|---|---|
+| SAP Certified - Back-End Developer - ABAP Cloud | SAP | 2026 | [Verify Credential](https://www.credly.com/badges/24bd62f3-e27d-480b-988a-c4d948a5930a) |
+| SAP ABAP & SAP S/4HANA Training | MiniU EdTech | 2025 | — |
+| Core Java & Full Stack Development | CISPRO Technologies | 2023 | — |
+| Java Programming Masterclass covering Java 11 & Java 17 | Udemy | 2022 | [View Certificate](https://ude.my/UC-d38476a3-feff-4fcb-bca6-1a81daf49812) |
+
+### SAP Official Certification
+
+- Certification: SAP Certified - Back-End Developer - ABAP Cloud
+- Issuing Organization: SAP
+- Issued: December 2026
+- Valid Until: December 2027
 
 <p align="left">
 <a href="https://www.credly.com/badges/24bd62f3-e27d-480b-988a-c4d948a5930a">
-<img src="https://img.shields.io/badge/Verify%20SAP-Certification-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Verify%20SAP-Certification-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="Verify SAP Certification"/>
+</a>
+</p>
+
+### Udemy Java Course Completion Certificate
+
+- Course: Java Programming Masterclass covering Java 11 & Java 17
+- Issuing Organization: Udemy
+- Instructor: Tim Buchalka
+- Completed: 12 May 2022
+- Course Duration: 80.5 Hours
+
+Completed comprehensive Java programming training, strengthening my knowledge of Core Java, Object-Oriented Programming and programming fundamentals.
+
+<p align="left">
+<a href="https://ude.my/UC-d38476a3-feff-4fcb-bca6-1a81daf49812">
+<img src="https://img.shields.io/badge/Udemy-Verify%20Certificate-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Verify Udemy Certificate"/>
 </a>
 </p>
 
@@ -149,12 +172,26 @@ Practice scenarios focused on exposing SAP business data through OData services.
 
 **Technologies:** SAP ABAP, SAP Gateway, OData and REST API concepts.
 
+> These projects represent SAP training and hands-on practice. I am currently building my GitHub source code portfolio and technical documentation.
+
 ---
 
 ## 💻 Additional Programming Skills
 
+### Java Programming
+
 - Core Java
+- Java 11 and Java 17
 - Object-Oriented Programming
+- Classes and Objects
+- Inheritance and Polymorphism
+- Encapsulation and Abstraction
+- Exception Handling
+- Collections Framework
+- Multithreading Fundamentals
+
+### Full Stack & Other Technologies
+
 - C and C++
 - SQL and MySQL
 - HTML5 and CSS3
@@ -169,37 +206,21 @@ Practice scenarios focused on exposing SAP business data through OData services.
 ### Languages and Tools
 
 <p align="left">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
-
 <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="45" height="45"/>
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/eclipse/eclipse-original.svg" alt="Eclipse" width="45" height="45"/>
-
 </p>
 
 ---
@@ -236,31 +257,33 @@ Seeking an opportunity as a Junior SAP ABAP Developer or SAP Technical Consultan
 <p align="left">
 
 <a href="https://www.linkedin.com/in/madhankumar01/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:madhanmaxz@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <a href="https://github.com/MadhankumarT96">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.credly.com/badges/24bd62f3-e27d-480b-988a-c4d948a5930a">
-<img src="https://img.shields.io/badge/Credly-SAP%20Certification-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Credly-SAP%20Certification-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="SAP Certification"/>
+</a>
+
+<a href="https://ude.my/UC-d38476a3-feff-4fcb-bca6-1a81daf49812">
+<img src="https://img.shields.io/badge/Udemy-Java%20Certificate-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy Certificate"/>
 </a>
 
 </p>
 
 ---
 
-## 📊 GitHub Statistics
-
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=MadhankumarT96&show_icons=true&theme=tokyonight" alt="GitHub Statistics"/>
+<b>Thank you for visiting my GitHub profile!</b>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadhankumarT96&layout=compact&theme=tokyonight" alt="Top Languages"/>
+SAP Development | Continuous Learning | Technical Innovation
 </p>
