@@ -264,13 +264,3 @@ Seeking an opportunity as a Junior SAP ABAP Developer or SAP Technical Consultan
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadhankumarT96&layout=compact&theme=tokyonight" alt="Top Languages"/>
 </p>
-
----
-
-<p align="center">
-<b>Thank you for visiting my GitHub profile!</b>
-</p>
-
-<p align="center">
-SAP Development | Continuous Learning | Technical Innovation
-</p>
