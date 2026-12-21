@@ -1,42 +1,276 @@
-<h1 align="center">Hi 👋, I'm MADHAN KUMAR.T</h1>
-<h3 align="center">Keen mechanical professional with a passion for technology and a versatile skill set looking forward to working in a challenging and responsible career opportunity to fully utilize my training and skills. Willing to step ahead out of my comfort zone and to construct my career path. Moreover, I’m happy to relocate for my career.</h3>
+ <h1 align="center">Hi 👋, I'm MADHAN KUMAR T</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=madhankumart96&label=Profile%20views&color=0e75b6&style=flat" alt="madhankumart96" /> </p>
+<h3 align="center">SAP Certified Back-End Developer – ABAP Cloud</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=madhankumart96" alt="madhankumart96" /></a> </p>
-
-- 🔭 I’m currently working on **technical trainer**
-
-- 🌱 I’m currently learning **SQL, JDBC, SPRING BOOT, HIBERNATE**
-
-- 👯 I’m looking to collaborate on **java and full stack developer**
-
-- 🤝 I’m looking for help with **as a developer role to work**
-
-- 💬 Ask me about **Core Java, Full Stack Development (HTML, CSS, Bootstrap, JavaScript, Node.js, React.js,express.js)**
-
-- 📫 How to reach me **madhankumarthiyagarajan01@gmail.com**
-
-- ⚡ Fun fact **I think I am funny in updating my skills**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/madhan-kumar-t-731777146" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/madhan-kumar-t-731777146" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/profile.php?id=100004836254739&sk=about" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100004836254739&sk=about" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/bizarre_enigma/#" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/bizarre_enigma/#" height="30" width="40" /></a>
+<p align="center">
+SAP ABAP | SAP S/4HANA | ABAP on HANA | CDS Views | OData | RAP Fundamentals
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=madhankumart96&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=madhankumart96&show_icons=true&locale=en&layout=compact" alt="madhankumart96" /></p>
+<p align="center">
+<img src="https://img.shields.io/badge/SAP-Certified-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/ABAP-Developer-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open%20to-Work-2EA44F?style=for-the-badge"/>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=madhankumart96&show_icons=true&locale=en" alt="madhankumart96" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=madhankumart96&" alt="madhankumart96" /></p>
+## 👨‍💻 About Me
 
+I am an SAP Certified Back-End Developer – ABAP Cloud with professional training and hands-on practice in SAP ABAP, SAP S/4HANA and ABAP on HANA.
 
-<!---
-MadhankumarT96/MadhankumarT96 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I hold a Bachelor's degree in Mechanical Engineering and have previous professional experience in technical training, academic management, manufacturing operations and quality control.
+
+My background combines programming knowledge, business process understanding, analytical thinking, leadership and technical problem-solving skills.
+
+- 🔭 Currently focused on SAP ABAP and SAP S/4HANA development.
+- 🌱 Learning advanced CDS Views, ABAP Cloud and RAP.
+- 👯 Interested in collaborating on SAP ABAP practice projects.
+- 🤝 Open to Junior SAP ABAP Developer and SAP Technical Consultant opportunities.
+- 💬 Ask me about SAP ABAP, DDIC, ALV Reports, OO ABAP, CDS Views, OData and Core Java.
+- 🌍 Based in Coimbatore, Tamil Nadu, India.
+- ✈️ Open to relocation, on-site, hybrid and remote opportunities.
+
+---
+
+## 🏆 Certifications
+
+| Certification | Issuing Organization |
+|---|---|
+| SAP Certified - Back-End Developer - ABAP Cloud | SAP |
+| SAP ABAP & SAP S/4HANA Training | MiniU EdTech |
+| Core Java & Full Stack Development | CISPRO Technologies |
+| Java SE 8 and SE 17 | Udemy |
+
+<p align="left">
+<a href="https://www.credly.com/badges/24bd62f3-e27d-480b-988a-c4d948a5930a">
+<img src="https://img.shields.io/badge/Verify%20SAP-Certification-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+</a>
+</p>
+
+---
+
+## 🛠️ SAP Technical Skills
+
+### Classical ABAP
+
+- Core ABAP
+- Object-Oriented ABAP
+- ABAP Data Dictionary (DDIC)
+- Classical and Interactive Reports
+- ALV Reports
+- Internal Tables and Work Areas
+- Modularization Techniques
+- Open SQL
+- Smart Forms
+- BAPI, BADI, BDC and RFC
+- LSMW and Data Migration
+- User Exits and Customer Exits
+- SAP Enhancements
+- Module Pool Programming
+- ABAP Debugging and Testing
+
+### Modern ABAP
+
+- SAP S/4HANA
+- ABAP on HANA
+- SAP HANA
+- ABAP Cloud
+- Core Data Services (CDS Views)
+- CDS Associations
+- Composite and Consumption Views
+- OData Services
+- SAP Gateway
+- CRUD Operations
+- RESTful ABAP Programming Model (RAP) Fundamentals
+- Eclipse ADT
+- SAP GUI
+
+### SAP Technologies
+
+<p align="left">
+<img src="https://img.shields.io/badge/SAP-ABAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAP-S%2F4HANA-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ABAP-Cloud-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CDS-Views-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OData-Services-F57C00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAP-Fundamentals-00897B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open-SQL-4479A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Eclipse-ADT-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white"/>
+</p>
+
+---
+
+## 📂 SAP Practice Projects
+
+### 1. SAP S/4HANA – Sales, Inventory & Billing Management
+
+Practice project focused on sales, inventory and billing business processes.
+
+- Custom tables, domains, data elements and structures.
+- Table Maintenance Generator (TMG).
+- Classical, interactive and ALV reports.
+- Sales order header and item reporting.
+- Interactive navigation to VA03.
+- Custom BAPI functionality.
+- BDC and LSMW data migration scenarios.
+- MIGO enhancement scenarios.
+- Smart Forms invoice generation.
+- GST calculations and barcode functionality.
+- ABAP debugging and testing.
+
+**Technologies:** SAP ABAP, S/4HANA, DDIC, ALV, Open SQL, BAPI, BDC, LSMW and Smart Forms.
+
+### 2. ABAP on HANA – CDS Views & Data Modeling
+
+Practice scenarios focused on modern ABAP development and data modeling.
+
+- Core Data Services Views.
+- CDS associations.
+- Composite and consumption views.
+- Modern Open SQL.
+- Code pushdown concepts.
+- Eclipse ADT.
+
+**Technologies:** ABAP on HANA, SAP HANA, CDS Views and Open SQL.
+
+### 3. SAP Gateway – OData Service Development
+
+Practice scenarios focused on exposing SAP business data through OData services.
+
+- Entity and entity set definitions.
+- CRUD operations.
+- Backend data processing.
+- OData service testing.
+- Debugging and response validation.
+
+**Technologies:** SAP ABAP, SAP Gateway, OData and REST API concepts.
+
+---
+
+## 💻 Additional Programming Skills
+
+- Core Java
+- Object-Oriented Programming
+- C and C++
+- SQL and MySQL
+- HTML5 and CSS3
+- Bootstrap
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- Git and GitHub
+- Postman
+
+### Languages and Tools
+
+<p align="left">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
+
+<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="45" height="45"/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/eclipse/eclipse-original.svg" alt="Eclipse" width="45" height="45"/>
+
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced ABAP on HANA
+- ABAP Cloud Development
+- Advanced CDS Views
+- RESTful ABAP Programming Model (RAP)
+- SAP S/4HANA Clean Core Principles
+- SAP Business Technology Platform (SAP BTP)
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering – Mechanical Engineering**
+
+INFO Institute of Engineering, affiliated with Anna University
+
+2014 – 2018
+
+---
+
+## 🎯 Career Objective
+
+Seeking an opportunity as a Junior SAP ABAP Developer or SAP Technical Consultant to apply my SAP technical knowledge, programming skills and business process understanding while contributing to SAP S/4HANA development and continuous improvement.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/madhankumar01/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:madhanmaxz@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/MadhankumarT96">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.credly.com/badges/24bd62f3-e27d-480b-988a-c4d948a5930a">
+<img src="https://img.shields.io/badge/Credly-SAP%20Certification-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=MadhankumarT96&show_icons=true&theme=tokyonight" alt="GitHub Statistics"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadhankumarT96&layout=compact&theme=tokyonight" alt="Top Languages"/>
+</p>
+
+---
+
+<p align="center">
+<b>Thank you for visiting my GitHub profile!</b>
+</p>
+
+<p align="center">
+SAP Development | Continuous Learning | Technical Innovation
+</p>
